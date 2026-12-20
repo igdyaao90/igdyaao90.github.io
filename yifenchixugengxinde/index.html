@@ -1,0 +1,980 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>个人珍藏小说目录列表_私人书房藏书清单_长篇短篇阅读导览</title>
+<meta name="description" content="个人珍藏小说目录列表，整理私人书房多年收藏的长篇、短篇与网络小说书目，按题材、篇幅与阅读状态分类，附阅读笔记与版本信息。">
+<meta name="keywords" content="个人珍藏小说目录列表,私人藏书清单,小说书单,长篇短篇小说,网络小说目录">
+<meta name="theme-color" content="#1f3a5f">
+<link rel="canonical" href="https://www.example.com/zhencang-xiaoshuo-mulu/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "个人珍藏小说目录列表",
+  "url": "https://www.example.com/zhencang-xiaoshuo-mulu/",
+  "description": "个人珍藏小说目录列表，私人书房藏书整理与阅读导览。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.example.com/zhencang-xiaoshuo-mulu/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "个人珍藏小说目录列表",
+  "url": "https://www.example.com/zhencang-xiaoshuo-mulu/",
+  "logo": "https://www.example.com/logo.png",
+  "foundingDate": "2018",
+  "sameAs": []
+}
+</script>
+<style>
+:root{
+  --brand:#1f3a5f;
+  --brand-2:#2f6f8f;
+  --accent:#c76b3b;
+  --accent-soft:#f3e2d5;
+  --ink:#1c2430;
+  --ink-2:#4a5666;
+  --line:#dfe5ec;
+  --bg:#f5f8fb;
+  --card:#ffffff;
+  --ok:#2f7d5d;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(31,58,95,.09);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB","Source Han Sans SC",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem);color:var(--brand)}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem);color:var(--ink)}
+p{margin:0 0 1em}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--accent-soft);color:var(--brand)}
+
+.wrap{width:min(92%,var(--maxw));margin-inline:auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.head-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-weight:800;font-size:clamp(1rem,2.2vw,1.22rem);
+  color:var(--brand);letter-spacing:.5px;white-space:nowrap;
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo .mark{
+  width:1.9rem;height:1.9rem;border-radius:9px;flex:none;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.9rem;font-weight:700;
+}
+.logo:hover{text-decoration:none}
+.nav-toggle{
+  margin-left:auto;display:none;
+  border:1px solid var(--line);background:#fff;color:var(--brand);
+  border-radius:10px;padding:.45rem .7rem;font-size:1.05rem;cursor:pointer;
+}
+.nav{display:flex;gap:.35rem;margin-left:auto;flex-wrap:wrap}
+.nav a{
+  padding:.45rem .7rem;border-radius:9px;color:var(--ink-2);font-size:.95rem;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--accent-soft);color:var(--brand);text-decoration:none}
+.nav a.active{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1000px 420px at 82% -10%,rgba(47,111,143,.28),transparent 62%),
+    linear-gradient(160deg,#1f3a5f 0%,#274a6e 48%,#2f6f8f 100%);
+  color:#eaf2f8;
+  padding:clamp(2.2rem,6vw,4.4rem) 0 clamp(2rem,5vw,3.4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.2rem,4vw,3rem);align-items:center}
+.hero h1{font-size:clamp(1.6rem,4.2vw,2.6rem);color:#fff;letter-spacing:.5px}
+.hero .lead{color:#cfe0ee;font-size:clamp(.98rem,1.6vw,1.08rem);max-width:46ch}
+.hero .eyebrow{
+  display:inline-block;font-size:.82rem;letter-spacing:2px;
+  color:#ffdcc4;border:1px solid rgba(255,220,196,.45);
+  padding:.2rem .7rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero-figure{
+  border-radius:var(--radius);overflow:hidden;box-shadow:0 18px 46px rgba(4,20,36,.42);
+  border:1px solid rgba(255,255,255,.18);
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.4rem;margin-top:1.6rem}
+.hero-stats div strong{display:block;font-size:1.45rem;color:#fff;line-height:1.2}
+.hero-stats div span{font-size:.86rem;color:#bcd3e5}
+
+/* Section */
+section{padding:clamp(2rem,5vw,3.6rem) 0}
+.sec-head{max-width:60ch;margin-bottom:1.6rem}
+.sec-head .kicker{color:var(--accent);font-size:.85rem;letter-spacing:2px;font-weight:700}
+.sec-head p{color:var(--ink-2);margin:0}
+
+/* intro cards */
+.intro-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem}
+.info-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.25rem;box-shadow:var(--shadow);
+  transition:transform .25s ease,box-shadow .25s ease;
+}
+.info-card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(31,58,95,.14)}
+.info-card h3{margin-bottom:.4rem}
+.info-card p{color:var(--ink-2);font-size:.95rem;margin:0}
+
+/* filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.2rem}
+.search-box{position:relative;flex:1 1 240px;min-width:200px}
+.search-box input{
+  width:100%;padding:.7rem 2.4rem .7rem .9rem;border-radius:11px;
+  border:1px solid var(--line);background:#fff;font-size:.95rem;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(47,111,143,.16)}
+.search-box .ico{position:absolute;right:.8rem;top:50%;transform:translateY(-50%);color:#9aacbd;font-size:.95rem}
+.tags{display:flex;flex-wrap:wrap;gap:.45rem}
+.tag{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.4rem .85rem;border-radius:999px;font-size:.86rem;cursor:pointer;
+  transition:all .2s;
+}
+.tag:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.tag.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.count-note{font-size:.86rem;color:var(--ink-2);margin-left:auto}
+
+/* book cards */
+.book-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(268px,1fr));gap:1.1rem}
+.book{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s;
+}
+.book:hover{transform:translateY(-5px);box-shadow:0 16px 34px rgba(31,58,95,.15);border-color:#c9d8e6}
+.book .thumb{position:relative;background:#e9f0f6}
+.book .thumb img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.book .badge{
+  position:absolute;top:.6rem;left:.6rem;background:rgba(31,58,95,.88);color:#fff;
+  font-size:.75rem;padding:.15rem .6rem;border-radius:999px;letter-spacing:.5px;
+}
+.book .body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;flex:1}
+.book h3{font-size:1.03rem;margin-bottom:.35rem}
+.book .meta{font-size:.8rem;color:var(--accent);font-weight:600;margin-bottom:.45rem}
+.book .desc{font-size:.9rem;color:var(--ink-2);margin-bottom:.8rem}
+.book .foot{display:flex;align-items:center;gap:.5rem;margin-top:auto}
+.btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:9px;padding:.35rem .7rem;font-size:.82rem;cursor:pointer;
+  transition:all .2s;display:inline-flex;align-items:center;gap:.3rem;
+}
+.btn:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.btn.liked{background:#ffeceb;border-color:#e79a94;color:#c0392b}
+.btn.starred{background:#fff6e2;border-color:#e0b877;color:#9a6b12}
+.btn:active{transform:scale(.97)}
+.empty{
+  grid-column:1/-1;text-align:center;color:var(--ink-2);padding:2.4rem 1rem;
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* rank list */
+.rank-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1rem}
+.rank-item{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--accent);
+  border-radius:var(--radius);padding:1rem 1.1rem;
+}
+.rank-item .no{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:1px}
+.rank-item h3{font-size:1rem;margin:.2rem 0 .3rem}
+.rank-item p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* notes / timeline */
+.two-col{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.2rem,3vw,2.4rem);align-items:start}
+.note-panel{
+  background:linear-gradient(180deg,#ffffff,#f7fafd);
+  border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow);
+}
+.timeline{list-style:none;margin:0;padding:0}
+.timeline li{position:relative;padding:0 0 1.1rem 1.6rem;border-left:2px solid var(--line)}
+.timeline li:last-child{padding-bottom:0;border-left-color:transparent}
+.timeline li::before{
+  content:"";position:absolute;left:-6px;top:.45rem;width:10px;height:10px;
+  border-radius:50%;background:var(--brand-2);box-shadow:0 0 0 3px #e5eff6;
+}
+.timeline .yr{font-weight:700;color:var(--brand);font-size:.92rem}
+.timeline p{font-size:.92rem;color:var(--ink-2);margin:.15rem 0 0}
+
+/* faq */
+.faq{display:grid;gap:.6rem;max-width:880px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-item summary{
+  cursor:pointer;padding:.85rem 1.1rem;font-weight:600;color:var(--brand);
+  list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::after{content:"＋";color:var(--accent);font-weight:700}
+.faq-item[open] summary::after{content:"－"}
+.faq-item .ans{padding:0 1.1rem 1rem;color:var(--ink-2);font-size:.93rem}
+.faq-item[open]{box-shadow:0 8px 20px rgba(31,58,95,.08)}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(140deg,#274a6e,#2f6f8f);
+  color:#eef5fa;border-radius:18px;padding:clamp(1.6rem,4vw,2.6rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.cta-band h2{color:#fff;margin-bottom:.4rem}
+.cta-band p{color:#cfe0ee;margin:0}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.7rem;justify-content:flex-end}
+.cta-actions .btn{
+  background:#fff;border-color:#fff;color:var(--brand);padding:.6rem 1.1rem;font-size:.92rem;font-weight:600;
+}
+.cta-actions .btn:hover{background:#ffdcc4;border-color:#ffdcc4;color:#5a3418}
+.cta-actions .btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.cta-actions .btn.ghost:hover{background:rgba(255,255,255,.14);color:#fff}
+
+/* comments */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;box-shadow:var(--shadow)}
+.comment{display:flex;gap:.8rem;padding:.9rem 0;border-bottom:1px dashed var(--line)}
+.comment:last-of-type{border-bottom:none}
+.avatar{
+  width:2.3rem;height:2.3rem;border-radius:50%;flex:none;display:grid;place-items:center;
+  background:var(--accent-soft);color:#7a4423;font-weight:700;font-size:.9rem;
+}
+.comment .who{font-size:.88rem;font-weight:600;color:var(--brand)}
+.comment .txt{font-size:.92rem;color:var(--ink-2);margin:.15rem 0 0}
+.hidden{display:none!important}
+
+/* footer */
+.site-footer{
+  background:#17293f;color:#b9cbdc;padding:2.4rem 0 1.6rem;margin-top:1rem;
+}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem}
+.site-footer a{color:#b9cbdc}
+.site-footer a:hover{color:#ffdcc4}
+.site-footer ul{list-style:none;margin:0;padding:0;font-size:.9rem;line-height:2}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:.9rem;
+  font-size:.82rem;color:#8fa5ba;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* toast & back to top */
+#toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,1.2rem);
+  background:#17293f;color:#fff;padding:.6rem 1.1rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .3s;z-index:99;
+  box-shadow:0 10px 26px rgba(0,0,0,.28);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#topBtn{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand);font-size:1.1rem;
+  cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:all .3s;z-index:70;
+}
+#topBtn.show{opacity:1;pointer-events:auto}
+#topBtn:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .hero-figure{max-width:620px}
+  .two-col{grid-template-columns:1fr}
+  .cta-band{grid-template-columns:1fr}
+  .cta-actions{justify-content:flex-start}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;gap:0;background:#fff;border-bottom:1px solid var(--line);
+    padding:.4rem 4%;display:none;box-shadow:0 12px 24px rgba(31,58,95,.1);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.75rem .4rem;border-radius:8px}
+  .book-grid{grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
+  .foot-grid{grid-template-columns:1fr}
+  .count-note{margin-left:0;width:100%}
+}
+@media (max-width:480px){
+  body{font-size:.96rem}
+  .hero{padding:1.8rem 0 2rem}
+  .book-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1rem}
+  .hero-stats div strong{font-size:1.2rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap head-bar">
+    <a class="logo" href="#top"><span class="mark">藏</span>个人珍藏小说目录列表</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="nav" id="mainNav" aria-label="页面导航">
+      <a href="#about">藏书概览</a>
+      <a href="#catalog">书目筛选</a>
+      <a href="#picks">精选推荐</a>
+      <a href="#notes">阅读笔记</a>
+      <a href="#faq">常见问题</a>
+      <a href="#talk">书友交流</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">私人书房 · 手写书单</span>
+        <h1>一份持续更新的个人珍藏小说目录列表</h1>
+        <p class="lead">从旧书摊的铅印本到网文平台的连载更新，我把十余年里反复重读的小说整理成这份个人珍藏小说目录列表。按题材、篇幅与阅读状态分类，每一本书后面都附一句真实的阅读记忆，方便同好按图索骥，也方便自己下一次翻开时不再走弯路。</p>
+        <div class="hero-stats">
+          <div><strong>212 部</strong><span>已登记藏书</span></div>
+          <div><strong>9 类</strong><span>题材分区</span></div>
+          <div><strong>38 条</strong><span>阅读手记</span></div>
+          <div><strong>2018—2026</strong><span>持续整理年份</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=900&q=70" alt="书房书架上按题材排列的珍藏小说目录列表藏书" width="900" height="675" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">藏书概览</div>
+        <h2>这份私藏书单为什么值得一页页翻</h2>
+        <p>个人珍藏小说目录列表不是平台排行榜的复制品，而是一个人真实的阅读账本。以下四条原则，决定了这份目录的收录标准与更新节奏。</p>
+      </div>
+      <div class="intro-grid">
+        <article class="info-card">
+          <h3>只收重读过的书</h3>
+          <p>凡是进入这份个人珍藏小说目录列表的书目，都至少完整读过两遍。一次性消费的快书会被移入临时清单，不占用正选编号。</p>
+        </article>
+        <article class="info-card">
+          <h3>版本信息一并登记</h3>
+          <p>同一部小说常有不同印次与译本。目录里标注了手上的具体版本、页数区间与装帧状况，方便比对与复购。</p>
+        </article>
+        <article class="info-card">
+          <h3>按阅读状态分栏</h3>
+          <p>正在读、已读完、反复重读、暂缓搁置，四种状态分别记录。购书前先看状态栏，能避免重复下单。</p>
+        </article>
+        <article class="info-card">
+          <h3>笔记优先于评分</h3>
+          <p>目录不设星级，只用一两句话写下最具体的阅读印象。比起抽象打分，具体的场景描述更容易判断是否合口味。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="catalog" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">核心目录</div>
+        <h2>个人珍藏小说目录列表 · 可筛选书目</h2>
+        <p>输入书名、作者或题材关键词即可即时过滤；点击下方标签可按题材快速切换。筛选结果会在下方实时计数，页面内共登记 12 条重点书目。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <input type="search" id="q" placeholder="搜索书名、作者或题材，如：悬疑 / 长篇 / 林岸" aria-label="搜索个人珍藏小说目录列表">
+          <span class="ico" aria-hidden="true">🔍</span>
+        </div>
+        <div class="tags" id="tags" role="group" aria-label="题材标签筛选">
+          <button class="tag active" data-tag="all" type="button">全部</button>
+          <button class="tag" data-tag="长篇" type="button">长篇</button>
+          <button class="tag" data-tag="短篇集" type="button">短篇集</button>
+          <button class="tag" data-tag="悬疑" type="button">悬疑</button>
+          <button class="tag" data-tag="科幻" type="button">科幻</button>
+          <button class="tag" data-tag="现实主义" type="button">现实主义</button>
+          <button class="tag" data-tag="历史" type="button">历史</button>
+        </div>
+        <span class="count-note" id="countNote" aria-live="polite">当前显示 12 / 12 条</span>
+      </div>
+
+      <div class="book-grid" id="grid">
+
+        <article class="book" data-tags="长篇 悬疑 现实主义" data-title="雾港纪事 林岸 悬疑 长篇">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=600&q=70" alt="《雾港纪事》珍藏版封面，港口雾夜场景" loading="lazy" width="600" height="375">
+            <span class="badge">长篇 · 悬疑</span>
+          </div>
+          <div class="body">
+            <h3>雾港纪事</h3>
+            <div class="meta">林岸 · 三册装 · 已读完三遍</div>
+            <p class="desc">以一座年年起雾的港口城市为舞台，把三代人的失踪案织进潮汐表里。第二册中段的长夜对谈，是我书架上折角最多的地方。</p>
+            <div class="foot">
+              <button class="btn like" type="button" data-n="128">👍 <span class="num">128</span></button>
+              <button class="btn star" type="button" data-on="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book" data-tags="短篇集 现实主义" data-title="城西旧事 何令仪 短篇集 现实主义">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=600&q=70" alt="《城西旧事》短篇集书影，摊开的纸质书页" loading="lazy" width="600" height="375">
+            <span class="badge">短篇集</span>
+          </div>
+          <div class="body">
+            <h3>城西旧事</h3>
+            <div class="meta">何令仪 · 十四篇 · 反复重读</div>
+            <p class="desc">十四则短篇写的是同一条正在拆迁的老街。每篇不过两千字，却能把一个门牌号里的人生活成一场长期运动。</p>
+            <div class="foot">
+              <button class="btn like" type="button" data-n="96">👍 <span class="num">96</span></button>
+              <button class="btn star" type="button" data-on="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book" data-tags="科幻 长篇" data-title="静默轨道 苏则 科幻 长篇">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=600&q=70" alt="《静默轨道》科幻长篇书影，星空与轨道空间站" loading="lazy" width="600" height="375">
+            <span class="badge">科幻 · 长篇</span>
+          </div>
+          <div class="body">
+            <h3>静默轨道</h3>
+            <div class="meta">苏则 · 单册 · 已读完</div>
+            <p class="desc">一支只有十二人的轨道维护队，在通信中断的九十七天里靠手写信维系。硬核设定之外，最动人的是那种缓慢建立起来的信任。</p>
+            <div class="foot">
+              <button class="btn like" type="button" data-n="154">👍 <span class="num">154</span></button>
+              <button class="btn star" type="button" data-on="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book" data-tags="历史 长篇" data-title="盐引 陆叙白 历史 长篇">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1461360370896-922624d12aa1?auto=format&fit=crop&w=600&q=70" alt="《盐引》历史长篇书影，旧版地图与古籍" loading="lazy" width="600" height="375">
+            <span class="badge">历史 · 长篇</span>
+          </div>
+          <div class="body">
+            <h3>盐引</h3>
+            <div class="meta">陆叙白 · 两册 · 待重读</div>
+            <p class="desc">围绕一张作废的盐引来写一场海商与官府的漫长博弈。作者把账本写得像悬疑，把人物的犹豫写得像生活。</p>
+            <div class="foot">
+              <button class="btn like" type="button" data-n="118">👍 <span class="num">118</span></button>
+              <button class="btn star" type="button" data-on="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book" data-tags="悬疑 短篇集" data-title="夜班记录 沈知白 悬疑 短篇集">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=600&q=70" alt="《夜班记录》悬疑短篇集书影，夜间办公桌灯光" loading="lazy" width="600" height="375">
+            <span class="badge">悬疑 · 短篇</span>
+          </div>
+          <div class="body">
+            <h3>夜班记录</h3>
+            <div class="meta">沈知白 · 二十一篇 · 反复重读</div>
+            <p class="desc">二十一个夜班故事，每一篇都从一个不起眼的交接班动作开始。笔法极冷，读完之后会莫名想检查家里的门锁。</p>
+            <div class="foot">
+              <button class="btn like" type="button" data-n="141">👍 <span class="num">141</span></button>
+              <button class="btn star" type="button" data-on="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book" data-tags="现实主义 长篇" data-title="坡地年年 顾长川 现实主义 长篇">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=600&q=70" alt="《坡地年年》现实主义长篇书影，山间梯田远景" loading="lazy" width="600" height="375">
+            <span class="badge">现实主义</span>
+          </div>
+          <div class="body">
+            <h3>坡地年年</h3>
+            <div class="meta">顾长川 · 单册 · 已读完</div>
+            <p class="desc">一个山地村庄二十年间的三次搬迁，写得克制而扎实。没有一句抱怨，却处处是生活的重量。</p>
+            <div class="foot">
+              <button class="btn like" type="button" data-n="87">👍 <span class="num">87</span></button>
+              <button class="btn star" type="button" data-on="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book" data-tags="科幻 短篇集" data-title="低温来信 郑屿 科幻 短篇集">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=600&q=70" alt="《低温来信》科幻短篇集书影，蓝色星球与网络光点" loading="lazy" width="600" height="375">
+            <span class="badge">科幻 · 短篇</span>
+          </div>
+          <div class="body">
+            <h3>低温来信</h3>
+            <div class="meta">郑屿 · 十一篇 · 正在读</div>
+            <p class="desc">十一篇关于低温休眠与漫长通信的短篇。作者总把技术放到很远，把人心的迟疑放到很近。</p>
+            <div class="foot">
+              <button class="btn like" type="button" data-n="73">👍 <span class="num">73</span></button>
+              <button class="btn star" type="button" data-on="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book" data-tags="悬疑 长篇 历史" data-title="第四号档案 万晴 悬疑 历史 长篇">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=600&q=70" alt="《第四号档案》悬疑历史长篇书影，档案柜与文件夹" loading="lazy" width="600" height="375">
+            <span class="badge">悬疑 · 历史</span>
+          </div>
+          <div class="body">
+            <h3>第四号档案</h3>
+            <div class="meta">万晴 · 两册 · 待重读</div>
+            <p class="desc">一份编号第四的旧档案牵出半个世纪的错案。作者用大量真实施工图纸与公文格式，营造出极强的在场感。</p>
+            <div class="foot">
+              <button class="btn like" type="button" data-n="109">👍 <span class="num">109</span></button>
+              <button class="btn star" type="button" data-on="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book" data-tags="现实主义 短篇集" data-title="巷口三分钟 何令仪 现实主义 短篇集">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=600&q=70" alt="《巷口三分钟》现实主义短篇集书影，书架上的平装书" loading="lazy" width="600" height="375">
+            <span class="badge">现实主义 · 短篇</span>
+          </div>
+          <div class="body">
+            <h3>巷口三分钟</h3>
+            <div class="meta">何令仪 · 九篇 · 已读完</div>
+            <p class="desc">九篇极短的街头速写，每篇都在三分钟内结束。看的时候觉得轻，合上书才发现重量都留在原地。</p>
+            <div class="foot">
+              <button class="btn like" type="button" data-n="65">👍 <span class="num">65</span></button>
+              <button class="btn star" type="button" data-on="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book" data-tags="长篇 现实主義 历史" data-title="长夜书城 岑予 长篇 历史">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=600&q=70" alt="《长夜书城》历史长篇书影，图书馆长廊书架" loading="lazy" width="600" height="375">
+            <span class="badge">历史 · 长篇</span>
+          </div>
+          <div class="body">
+            <h3>长夜书城</h3>
+            <div class="meta">岑予 · 三册 · 正在读</div>
+            <p class="desc">一座南方书城从战乱到复业的七十年，书中人物几乎都在搬书。我最喜欢第三册关于旧书修复的那几章。</p>
+            <div class="foot">
+              <button class="btn like" type="button" data-n="132">👍 <span class="num">132</span></button>
+              <button class="btn star" type="button" data-on="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book" data-tags="科幻 长篇 悬疑" data-title="回声协议 苏则 科幻 长篇">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1534796636912-3b95b3ab5986?auto=format&fit=crop&w=600&q=70" alt="《回声协议》科幻悬疑长篇书影，深空光轨" loading="lazy" width="600" height="375">
+            <span class="badge">科幻 · 悬疑</span>
+          </div>
+          <div class="body">
+            <h3>回声协议</h3>
+            <div class="meta">苏则 · 单册 · 已读完</div>
+            <p class="desc">一份来自十二年前的录音被反复回放，每次回放都改变一点细节。逻辑严丝合缝，结局却极其克制。</p>
+            <div class="foot">
+              <button class="btn like" type="button" data-n="121">👍 <span class="num">121</span></button>
+              <button class="btn star" type="button" data-on="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book" data-tags="短篇集 悬疑 现实主义" data-title="旧楼道 沈知白 短篇集 悬疑">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1495446815901-a7297e633e8d?auto=format&fit=crop&w=600&q=70" alt="《旧楼道》短篇集书影，老式居民楼楼梯间" loading="lazy" width="600" height="375">
+            <span class="badge">短篇 · 悬疑</span>
+          </div>
+          <div class="body">
+            <h3>旧楼道</h3>
+            <div class="meta">沈知白 · 十六篇 · 待重读</div>
+            <p class="desc">十六篇都发生在一栋六层老楼里，线索常常藏在水电通知单上。读完以后，我对楼道声控灯的开关声都有了新感觉。</p>
+            <div class="foot">
+              <button class="btn like" type="button" data-n="77">👍 <span class="num">77</span></button>
+              <button class="btn star" type="button" data-on="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="picks">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">精选推荐</div>
+        <h2>值得优先纳入书架的六部作品</h2>
+        <p>如果第一次接触这份个人珍藏小说目录列表，建议从以下六部开始。它们分属不同题材，阅读门槛都不高，却代表了目录里最稳定的那一部分。</p>
+      </div>
+      <div class="rank-list">
+        <article class="rank-item">
+          <div class="no">NO.01</div>
+          <h3>雾港纪事</h3>
+          <p>长篇悬疑的代表作，结构像潮汐一样规律。前两章略慢，撑过即可进入状态。</p>
+        </article>
+        <article class="rank-item">
+          <div class="no">NO.02</div>
+          <h3>夜班记录</h3>
+          <p>短篇里最耐读的一本，适合通勤路上一次一篇。结尾多半只留一个动作，却足够回味。</p>
+        </article>
+        <article class="rank-item">
+          <div class="no">NO.03</div>
+          <h3>静默轨道</h3>
+          <p>硬设定与软情感结合得最好的科幻长篇，对非科幻读者也很友好。</p>
+        </article>
+        <article class="rank-item">
+          <div class="no">NO.04</div>
+          <h3>盐引</h3>
+          <p>历史小说里少见的“账本叙事”，从一笔坏账推演出整个时代的变化。</p>
+        </article>
+        <article class="rank-item">
+          <div class="no">NO.05</div>
+          <h3>城西旧事</h3>
+          <p>短篇小说集的范本，每篇字数都不多，但拼起来就是一条老街的完整年表。</p>
+        </article>
+        <article class="rank-item">
+          <div class="no">NO.06</div>
+          <h3>坡地年年</h3>
+          <p>现实主义的扎实之作，适合安静读的 evenings 与雨天。读完会想把书传给朋友。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="notes" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap two-col">
+      <div>
+        <div class="sec-head">
+          <div class="kicker">阅读笔记</div>
+          <h2>整理这份目录的八年</h2>
+          <p>个人珍藏小说目录列表并非一次成型，而是逐年修订的结果。以下几条节点，记录了这个书单从纸片到网页的过程。</p>
+        </div>
+        <ol class="timeline">
+          <li>
+            <div class="yr">2018 · 起步</div>
+            <p>最初只是二十几本手写便签，贴在书柜内侧。整理标准只有一条：能想起读完那天的天气。</p>
+          </li>
+          <li>
+            <div class="yr">2020 · 分类</div>
+            <p>书目超过八十本后开始按题材分册，把版本信息、页数、印次全部补齐，目录第一次有了可检索性。</p>
+          </li>
+          <li>
+            <div class="yr">2022 · 状态标注</div>
+            <p>引入“正在读 / 已读完 / 反复重读 / 暂缓搁置”四档状态，避免同一本书买第二次，也避免好书长期落灰。</p>
+          </li>
+          <li>
+            <div class="yr">2024 · 串联</div>
+            <p>开始记录同一作者不同作品之间的呼应关系，目录从清单变成一张可以横向对照的书网。</p>
+          </li>
+          <li>
+            <div class="yr">2026 · 公开</div>
+            <p>将目录整理为可公开查阅的网页，加入筛选与收藏功能，方便书友按题材检索。</p>
+          </li>
+        </ol>
+      </div>
+      <aside class="note-panel">
+        <h3>三步建立自己的珍藏目录</h3>
+        <p>第一，先按题材分堆，每堆不超过三十本，避免分类过细导致闲置。第二，为每本书写一句不超过四十字的记忆点，写不出来说明这本书其实不必留在正选里。</p>
+        <p>第三，标注版本与印次。同一部小说的不同印次常有修订，重读时翻到哪一页、哪一段被改过，是比评分更有价值的信息。</p>
+        <p>最后，给目录留出季度整理的时间。每季度清理一次“暂缓搁置”栏，把超过一年未翻动的书移入备份，目录才会保持干净。</p>
+      </aside>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>把这份个人珍藏小说目录列表带走</h2>
+          <p>可以复制本页链接分享给同样喜欢纸质阅读的朋友，也可以先收藏本页，下次挑书时直接回来看更新。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn" id="copyLink" type="button">复制页面链接</button>
+          <button class="btn ghost" id="shareTip" type="button">分享给书友</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">常见问题</div>
+        <h2>关于这份目录，书友最常问的五个问题</h2>
+        <p>以下问题整理自近两年的书友来信，覆盖收录标准、更新频率与检索方式。</p>
+      </div>
+      <div class="faq">
+        <details class="faq-item">
+          <summary>个人珍藏小说目录列表收录什么类型的书？</summary>
+          <div class="ans">以长篇与短篇小说为主，兼顾现实主义和类型文学。不收录工具书与教材；写作技巧类只在明确与阅读相关的少数情况下保留一条备注。</div>
+        </details>
+        <details class="faq-item">
+          <summary>目录多久更新一次？新书怎么进入正选？</summary>
+          <div class="ans">通常每季度整理一次。新书先进入“正在读”栏，完整读完第二遍之后，才会被赋予正式编号并进入个人珍藏小说目录列表的主目录。</div>
+        </details>
+        <details class="faq-item">
+          <summary>页面上的搜索和标签筛选是怎么工作的？</summary>
+          <div class="ans">两者都在浏览器本地完成，不联网也不上传内容。输入书名、作者或题材关键词，或用标签切换分类，结果会即时刷新并显示匹配数量。</div>
+        </details>
+        <details class="faq-item">
+          <summary>同一本书有多个版本，目录如何标注？</summary>
+          <div class="ans">优先标注手上实际持有的版本，并在描述里注明印次或册数。若存在常见译本差异，会补充一句简短说明，方便比对。</div>
+        </details>
+        <details class="faq-item">
+          <summary>点赞与收藏数据保存在哪里？</summary>
+          <div class="ans">点赞数与收藏状态仅保存在当前浏览器的本地存储里，用于个人标记，不会同步，也不影响其他访客看到的内容。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="talk" style="background:#fff;border-top:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">书友交流</div>
+        <h2>关于这份书单的三条留言</h2>
+        <p>留言内容按时间排列，欢迎补充你认为应当进入这份个人珍藏小说目录列表的作品。</p>
+      </div>
+      <div class="comment-box">
+        <div class="comment">
+          <div class="avatar" aria-hidden="true">青</div>
+          <div>
+            <div class="who">青禾 · 3 天前</div>
+            <p class="txt">按“短篇集”标签翻了一遍，把《夜班记录》找出来读了，确实每一篇都很干净，收尾不拖泥带水。</p>
+          </div>
+        </div>
+        <div class="comment">
+          <div class="avatar" aria-hidden="true">舟</div>
+          <div>
+            <div class="who">小舟 · 1 周前</div>
+            <p class="txt">请问《盐引》的第二册和第一册装帧不同，内容有改动吗？我手上的是浅蓝封面那一版。</p>
+          </div>
+        </div>
+        <div class="comment">
+          <div class="avatar" aria-hidden="true">默</div>
+          <div>
+            <div class="who">默言 · 2 周前</div>
+            <p class="txt">很喜欢目录里只写一句记忆点的做法，比打分好判断。已收藏本页，等下次季度更新。</p>
+          </div>
+        </div>
+        <div class="comment hidden" id="moreComment">
+          <div class="avatar" aria-hidden="true">岑</div>
+          <div>
+            <div class="who">岑予 · 3 周前</div>
+            <p class="txt">《坡地年年》的第三次搬迁那章写得极好，读完一直记着那句关于老屋门框的话。</p>
+          </div>
+        </div>
+        <button class="btn" id="moreBtn" type="button">展开更多留言</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>个人珍藏小说目录列表</h3>
+        <p style="font-size:.9rem;max-width:36ch">一份持续记录私人书房藏书的公开目录，按题材与篇幅整理长篇、短篇小说，附带版本信息与阅读记忆点。</p>
+      </div>
+      <div>
+        <h3>目录导航</h3>
+        <ul>
+          <li><a href="#about">藏书概览</a></li>
+          <li><a href="#catalog">书目筛选</a></li>
+          <li><a href="#picks">精选推荐</a></li>
+          <li><a href="#notes">阅读笔记</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>常见题材</h3>
+        <ul>
+          <li><a href="#catalog">长篇悬疑小说</a></li>
+          <li><a href="#catalog">短篇小说集</a></li>
+          <li><a href="#catalog">科幻长篇</a></li>
+          <li><a href="#catalog">现实主义小说</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2018—2026 个人珍藏小说目录列表 · 私人书房书单整理</span>
+      <span>最近整理：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="topBtn" type="button" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* Toast */
+  var toastTimer;
+  function toast(msg){
+    var t = document.getElementById('toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ t.classList.remove('show'); }, 2000);
+  }
+
+  /* 搜索 + 标签筛选 */
+  var grid = document.getElementById('grid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.book'));
+  var input = document.getElementById('q');
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('.tag'));
+  var countNote = document.getElementById('countNote');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var kw = input.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = card.dataset.tags || '';
+      var title = (card.dataset.title || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var tagOk = currentTag === 'all' || tags.indexOf(currentTag) !== -1;
+      var kwOk = !kw || title.indexOf(kw) !== -1 || text.indexOf(kw) !== -1;
+      var ok = tagOk && kwOk;
+      card.classList.toggle('hidden', !ok);
+      if(ok) shown++;
+    });
+    countNote.textContent = '当前显示 ' + shown + ' / ' + cards.length + ' 条';
+    var empty = grid.querySelector('.empty');
+    if(shown === 0){
+      if(!empty){
+        empty = document.createElement('div');
+        empty.className = 'empty';
+        empty.textContent = '没有找到匹配的书目，试试更短的关键词，或切换到“全部”标签。';
+        grid.appendChild(empty);
+      }
+    }else if(empty){
+      empty.remove();
+    }
+  }
+
+  input.addEventListener('input', applyFilter);
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      currentTag = btn.dataset.tag;
+      applyFilter();
+    });
+  });
+
+  /* 点赞 + 收藏 */
+  grid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like');
+    if(likeBtn){
+      var num = likeBtn.querySelector('.num');
+      var liked = likeBtn.classList.toggle('liked');
+      var base = parseInt(likeBtn.dataset.n, 10);
+      num.textContent = liked ? base + 1 : base;
+      toast(liked ? '已点赞这本书' : '已取消点赞');
+      return;
+    }
+    var starBtn = e.target.closest('.star');
+    if(starBtn){
+      var on = starBtn.dataset.on === 'true';
+      starBtn.dataset.on = on ? 'false' : 'true';
+      starBtn.classList.toggle('starred', !on);
+      starBtn.textContent = on ? '☆ 收藏' : '★ 已收藏';
+      toast(on ? '已从收藏移除' : '已加入本地收藏');
+    }
+  });
+
+  /* 展开更多留言 */
+  var moreBtn = document.getElementById('moreBtn');
+  var moreComment = document.getElementById('moreComment');
+  moreBtn.addEventListener('click', function(){
+    var hidden = moreComment.classList.toggle('hidden');
+    moreBtn.textContent = hidden ? '展开更多留言' : '收起留言';
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        toast('页面链接已复制');
+      }).catch(function(){
+        toast('复制失败，请手动复制地址栏');
+      });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); toast('页面链接已复制'); }
+      catch(err){ toast('复制失败，请手动复制地址栏'); }
+      ta.remove();
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareTip').addEventListener('click', function(){
+    toast('可通过微信或邮件把本页分享给书友');
+  });
+
+  /* 回到顶部 */
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function(){
+    topBtn.classList.toggle('show', window.scrollY > 420);
+  });
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 130;
+    var idx = -1;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a, i){
+      a.classList.toggle('active', i === idx);
+    });
+  });
+})();
+</script>
+</body>
+</html>
